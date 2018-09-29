@@ -1,0 +1,1 @@
+Welcome to the SocialMediaMarket_token_smart_contract wiki!
